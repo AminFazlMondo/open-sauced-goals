@@ -1,13 +1,13 @@
 [
   {
     "full_name": "workadventure/workadventure",
-    "stargazers_count": 6005,
-    "open_issues_count": 1009,
-    "forks_count": 1040
+    "stargazers_count": 6009,
+    "open_issues_count": 1025,
+    "forks_count": 1044
   },
   {
     "full_name": "nraiden/cofounder",
-    "stargazers_count": 6635,
+    "stargazers_count": 6637,
     "open_issues_count": 68,
     "forks_count": 708
   },
@@ -15,7 +15,7 @@
     "full_name": "dynamodb-toolbox/dynamodb-toolbox",
     "stargazers_count": 1997,
     "open_issues_count": 38,
-    "forks_count": 189
+    "forks_count": 188
   },
   {
     "full_name": "MondoPower/mondo-cmsep-dashboard",
@@ -25,13 +25,13 @@
   },
   {
     "full_name": "homebridge/homebridge",
-    "stargazers_count": 25593,
+    "stargazers_count": 25595,
     "open_issues_count": 5,
-    "forks_count": 2012
+    "forks_count": 2013
   },
   {
     "full_name": "winglang/wing",
-    "stargazers_count": 5403,
+    "stargazers_count": 5404,
     "open_issues_count": 880,
     "forks_count": 219
   },
@@ -43,32 +43,32 @@
   },
   {
     "full_name": "salomonelli/best-resume-ever",
-    "stargazers_count": 16475,
+    "stargazers_count": 16473,
     "open_issues_count": 57,
-    "forks_count": 2248
+    "forks_count": 2249
   },
   {
     "full_name": "resume/resume.github.com",
-    "stargazers_count": 62898,
+    "stargazers_count": 62896,
     "open_issues_count": 80,
-    "forks_count": 1373
+    "forks_count": 1372
   },
   {
     "full_name": "foxlet/macOS-Simple-KVM",
-    "stargazers_count": 13933,
+    "stargazers_count": 13931,
     "open_issues_count": 360,
-    "forks_count": 1129
+    "forks_count": 1128
   },
   {
     "full_name": "cdklabs/cdk-watchful",
-    "stargazers_count": 540,
+    "stargazers_count": 539,
     "open_issues_count": 7,
     "forks_count": 38
   },
   {
     "full_name": "projen/projen",
-    "stargazers_count": 2963,
-    "open_issues_count": 229,
-    "forks_count": 431
+    "stargazers_count": 2964,
+    "open_issues_count": 235,
+    "forks_count": 432
   }
 ]
