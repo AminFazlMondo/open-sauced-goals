@@ -1,9 +1,9 @@
 [
   {
     "full_name": "workadventure/workadventure",
-    "stargazers_count": 6009,
-    "open_issues_count": 1025,
-    "forks_count": 1044
+    "stargazers_count": 6014,
+    "open_issues_count": 1035,
+    "forks_count": 1047
   },
   {
     "full_name": "nraiden/cofounder",
@@ -14,7 +14,7 @@
   {
     "full_name": "dynamodb-toolbox/dynamodb-toolbox",
     "stargazers_count": 1997,
-    "open_issues_count": 38,
+    "open_issues_count": 26,
     "forks_count": 188
   },
   {
@@ -25,13 +25,13 @@
   },
   {
     "full_name": "homebridge/homebridge",
-    "stargazers_count": 25595,
-    "open_issues_count": 5,
-    "forks_count": 2013
+    "stargazers_count": 25598,
+    "open_issues_count": 6,
+    "forks_count": 2011
   },
   {
     "full_name": "winglang/wing",
-    "stargazers_count": 5404,
+    "stargazers_count": 5402,
     "open_issues_count": 880,
     "forks_count": 219
   },
@@ -43,21 +43,21 @@
   },
   {
     "full_name": "salomonelli/best-resume-ever",
-    "stargazers_count": 16473,
+    "stargazers_count": 16472,
     "open_issues_count": 57,
     "forks_count": 2249
   },
   {
     "full_name": "resume/resume.github.com",
-    "stargazers_count": 62896,
-    "open_issues_count": 80,
-    "forks_count": 1372
+    "stargazers_count": 62891,
+    "open_issues_count": 81,
+    "forks_count": 1373
   },
   {
     "full_name": "foxlet/macOS-Simple-KVM",
-    "stargazers_count": 13931,
+    "stargazers_count": 13930,
     "open_issues_count": 360,
-    "forks_count": 1128
+    "forks_count": 1129
   },
   {
     "full_name": "cdklabs/cdk-watchful",
@@ -68,7 +68,7 @@
   {
     "full_name": "projen/projen",
     "stargazers_count": 2964,
-    "open_issues_count": 235,
+    "open_issues_count": 238,
     "forks_count": 432
   }
 ]
